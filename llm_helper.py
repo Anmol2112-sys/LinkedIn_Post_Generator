@@ -2,9 +2,7 @@ import os
 from dotenv import load_dotenv
 from langchain_groq import ChatGroq
 
-load_dotenv("key.env")
-
-api_key = os.getenv("GROQ_API_KEY")
+xxxxxxx
 
 if not api_key:
     raise ValueError(
